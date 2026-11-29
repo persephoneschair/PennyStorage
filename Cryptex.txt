@@ -41,7 +41,8 @@
     "nowcutthatout",
     "samstersamster",
     "oni91_573",
-    "welikeshapes"
+    "welikeshapes",
+    "nowcutthatout"
   ],
   "silverMedallists": [
     "abme208",
@@ -107,7 +108,8 @@
     "samstersamster",
     "welikeshapes",
     "thelupineone",
-    "thelupineone"
+    "thelupineone",
+    "samstersamster"
   ],
   "bronzeMedallists": [
     "apeminkie",
@@ -181,7 +183,8 @@
     "nowcutthatout",
     "samstersamster",
     "sdrawkcassab",
-    "riffraccoon"
+    "riffraccoon",
+    "thelupineone"
   ],
   "lobbyMedallists": []
 }

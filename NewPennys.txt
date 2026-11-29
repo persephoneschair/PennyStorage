@@ -39,8 +39,8 @@
     {
       "PlayerName": "abme208",
       "AuthorCredits": 0,
-      "CurrentSeasonPennys": 18492,
-      "AllTimePennys": 582486
+      "CurrentSeasonPennys": 22546,
+      "AllTimePennys": 586540
     },
     {
       "PlayerName": "adamantris",
@@ -165,8 +165,8 @@
     {
       "PlayerName": "apeminkie",
       "AuthorCredits": 24,
-      "CurrentSeasonPennys": 9833,
-      "AllTimePennys": 231202
+      "CurrentSeasonPennys": 10444,
+      "AllTimePennys": 231813
     },
     {
       "PlayerName": "apodonuevo",
@@ -278,9 +278,9 @@
     },
     {
       "PlayerName": "bc2014",
-      "AuthorCredits": 37,
-      "CurrentSeasonPennys": 32077,
-      "AllTimePennys": 408311
+      "AuthorCredits": 38,
+      "CurrentSeasonPennys": 40971,
+      "AllTimePennys": 417205
     },
     {
       "PlayerName": "beninsweden",
@@ -525,8 +525,8 @@
     {
       "PlayerName": "cjbinks",
       "AuthorCredits": 0,
-      "CurrentSeasonPennys": 13972,
-      "AllTimePennys": 178014
+      "CurrentSeasonPennys": 15321,
+      "AllTimePennys": 179363
     },
     {
       "PlayerName": "clayton_",
@@ -549,8 +549,8 @@
     {
       "PlayerName": "cliveoflegend",
       "AuthorCredits": 42,
-      "CurrentSeasonPennys": 17932,
-      "AllTimePennys": 459493
+      "CurrentSeasonPennys": 18626,
+      "AllTimePennys": 460187
     },
     {
       "PlayerName": "codenamechloe",
@@ -567,8 +567,8 @@
     {
       "PlayerName": "colin_so",
       "AuthorCredits": 7,
-      "CurrentSeasonPennys": 9372,
-      "AllTimePennys": 257123
+      "CurrentSeasonPennys": 11560,
+      "AllTimePennys": 259311
     },
     {
       "PlayerName": "colonel_hans_landa__",
@@ -597,8 +597,8 @@
     {
       "PlayerName": "conradillac",
       "AuthorCredits": 0,
-      "CurrentSeasonPennys": 15145,
-      "AllTimePennys": 220658
+      "CurrentSeasonPennys": 16495,
+      "AllTimePennys": 222008
     },
     {
       "PlayerName": "coolio1223",
@@ -1010,9 +1010,9 @@
     },
     {
       "PlayerName": "fluffybunesq",
-      "AuthorCredits": 17,
-      "CurrentSeasonPennys": 8096,
-      "AllTimePennys": 294826
+      "AuthorCredits": 18,
+      "CurrentSeasonPennys": 9557,
+      "AllTimePennys": 296287
     },
     {
       "PlayerName": "fluffysquirrel2",
@@ -1041,8 +1041,8 @@
     {
       "PlayerName": "freeruckus",
       "AuthorCredits": 0,
-      "CurrentSeasonPennys": 8814,
-      "AllTimePennys": 63711
+      "CurrentSeasonPennys": 10536,
+      "AllTimePennys": 65433
     },
     {
       "PlayerName": "ftww",
@@ -1239,8 +1239,8 @@
     {
       "PlayerName": "huds601",
       "AuthorCredits": 7,
-      "CurrentSeasonPennys": 1678,
-      "AllTimePennys": 31225
+      "CurrentSeasonPennys": 2838,
+      "AllTimePennys": 32385
     },
     {
       "PlayerName": "hunterdillon95",
@@ -1341,8 +1341,8 @@
     {
       "PlayerName": "jackwilfred",
       "AuthorCredits": 3,
-      "CurrentSeasonPennys": 5636,
-      "AllTimePennys": 131768
+      "CurrentSeasonPennys": 10534,
+      "AllTimePennys": 136666
     },
     {
       "PlayerName": "james_crossbell",
@@ -1383,8 +1383,8 @@
     {
       "PlayerName": "jeeisenz",
       "AuthorCredits": 0,
-      "CurrentSeasonPennys": 0,
-      "AllTimePennys": 133911
+      "CurrentSeasonPennys": 1000,
+      "AllTimePennys": 134911
     },
     {
       "PlayerName": "jefeesdios",
@@ -1497,8 +1497,8 @@
     {
       "PlayerName": "jr_plays_games",
       "AuthorCredits": 49,
-      "CurrentSeasonPennys": 12808,
-      "AllTimePennys": 381076
+      "CurrentSeasonPennys": 17072,
+      "AllTimePennys": 385340
     },
     {
       "PlayerName": "jsgplayz",
@@ -1569,8 +1569,8 @@
     {
       "PlayerName": "keglercoach",
       "AuthorCredits": 0,
-      "CurrentSeasonPennys": 2763,
-      "AllTimePennys": 136577
+      "CurrentSeasonPennys": 3013,
+      "AllTimePennys": 136827
     },
     {
       "PlayerName": "kendalite",
@@ -1635,8 +1635,8 @@
     {
       "PlayerName": "kollokola",
       "AuthorCredits": 47,
-      "CurrentSeasonPennys": 7341,
-      "AllTimePennys": 334610
+      "CurrentSeasonPennys": 7455,
+      "AllTimePennys": 334724
     },
     {
       "PlayerName": "krullon184",
@@ -1707,8 +1707,8 @@
     {
       "PlayerName": "lewist1",
       "AuthorCredits": 33,
-      "CurrentSeasonPennys": 5984,
-      "AllTimePennys": 200739
+      "CurrentSeasonPennys": 7142,
+      "AllTimePennys": 201897
     },
     {
       "PlayerName": "lina151992",
@@ -1881,8 +1881,8 @@
     {
       "PlayerName": "mattthespratt",
       "AuthorCredits": 1,
-      "CurrentSeasonPennys": 16072,
-      "AllTimePennys": 302432
+      "CurrentSeasonPennys": 18677,
+      "AllTimePennys": 305037
     },
     {
       "PlayerName": "max_e_million",
@@ -2085,8 +2085,8 @@
     {
       "PlayerName": "n0ta_cat",
       "AuthorCredits": 0,
-      "CurrentSeasonPennys": 187,
-      "AllTimePennys": 45582
+      "CurrentSeasonPennys": 298,
+      "AllTimePennys": 45693
     },
     {
       "PlayerName": "nanowowl",
@@ -2157,8 +2157,8 @@
     {
       "PlayerName": "nowcutthatout",
       "AuthorCredits": 43,
-      "CurrentSeasonPennys": 7384,
-      "AllTimePennys": 392187
+      "CurrentSeasonPennys": 8662,
+      "AllTimePennys": 393465
     },
     {
       "PlayerName": "nowhammies10",
@@ -2241,8 +2241,8 @@
     {
       "PlayerName": "oni91_573",
       "AuthorCredits": 116,
-      "CurrentSeasonPennys": 16441,
-      "AllTimePennys": 392435
+      "CurrentSeasonPennys": 20269,
+      "AllTimePennys": 396263
     },
     {
       "PlayerName": "opilordtime",
@@ -2265,8 +2265,8 @@
     {
       "PlayerName": "paulister",
       "AuthorCredits": 1,
-      "CurrentSeasonPennys": 4742,
-      "AllTimePennys": 94247
+      "CurrentSeasonPennys": 5576,
+      "AllTimePennys": 95081
     },
     {
       "PlayerName": "persephones_twitch_bot",
@@ -2397,8 +2397,8 @@
     {
       "PlayerName": "pr00gs",
       "AuthorCredits": 39,
-      "CurrentSeasonPennys": 24881,
-      "AllTimePennys": 399345
+      "CurrentSeasonPennys": 27418,
+      "AllTimePennys": 401882
     },
     {
       "PlayerName": "praecasts",
@@ -2409,8 +2409,8 @@
     {
       "PlayerName": "praestreams",
       "AuthorCredits": 0,
-      "CurrentSeasonPennys": 0,
-      "AllTimePennys": 7819
+      "CurrentSeasonPennys": 1000,
+      "AllTimePennys": 8819
     },
     {
       "PlayerName": "praevt",
@@ -2463,14 +2463,14 @@
     {
       "PlayerName": "puzzledan",
       "AuthorCredits": 1,
-      "CurrentSeasonPennys": 5754,
-      "AllTimePennys": 170149
+      "CurrentSeasonPennys": 5794,
+      "AllTimePennys": 170189
     },
     {
       "PlayerName": "pyropygmy",
       "AuthorCredits": 0,
-      "CurrentSeasonPennys": 11160,
-      "AllTimePennys": 279727
+      "CurrentSeasonPennys": 12824,
+      "AllTimePennys": 281391
     },
     {
       "PlayerName": "quetzalcoatl87",
@@ -2661,8 +2661,8 @@
     {
       "PlayerName": "royal_flush",
       "AuthorCredits": 152,
-      "CurrentSeasonPennys": 4750,
-      "AllTimePennys": 74776
+      "CurrentSeasonPennys": 5000,
+      "AllTimePennys": 75026
     },
     {
       "PlayerName": "royjohnson490",
@@ -2739,8 +2739,8 @@
     {
       "PlayerName": "samstersamster",
       "AuthorCredits": 76,
-      "CurrentSeasonPennys": 6336,
-      "AllTimePennys": 407394
+      "CurrentSeasonPennys": 7416,
+      "AllTimePennys": 408474
     },
     {
       "PlayerName": "sanderfs_",
@@ -2781,14 +2781,14 @@
     {
       "PlayerName": "scorecount",
       "AuthorCredits": 2,
-      "CurrentSeasonPennys": 2450,
-      "AllTimePennys": 35564
+      "CurrentSeasonPennys": 3700,
+      "AllTimePennys": 36814
     },
     {
       "PlayerName": "sdrawkcassab",
       "AuthorCredits": 0,
-      "CurrentSeasonPennys": 11425,
-      "AllTimePennys": 55002
+      "CurrentSeasonPennys": 13849,
+      "AllTimePennys": 57426
     },
     {
       "PlayerName": "sennen_hund",
@@ -2823,8 +2823,8 @@
     {
       "PlayerName": "shadowmanepx41",
       "AuthorCredits": 33,
-      "CurrentSeasonPennys": 14791,
-      "AllTimePennys": 211526
+      "CurrentSeasonPennys": 17364,
+      "AllTimePennys": 214099
     },
     {
       "PlayerName": "shadowolf2971",
@@ -2859,8 +2859,8 @@
     {
       "PlayerName": "silverelectron",
       "AuthorCredits": 0,
-      "CurrentSeasonPennys": 2296,
-      "AllTimePennys": 166249
+      "CurrentSeasonPennys": 2971,
+      "AllTimePennys": 166924
     },
     {
       "PlayerName": "simsim_94",
@@ -2877,8 +2877,8 @@
     {
       "PlayerName": "sj1307",
       "AuthorCredits": 0,
-      "CurrentSeasonPennys": 6890,
-      "AllTimePennys": 203385
+      "CurrentSeasonPennys": 7848,
+      "AllTimePennys": 204343
     },
     {
       "PlayerName": "SJP",
@@ -3021,8 +3021,8 @@
     {
       "PlayerName": "stimpsonsangle",
       "AuthorCredits": 41,
-      "CurrentSeasonPennys": 9196,
-      "AllTimePennys": 393422
+      "CurrentSeasonPennys": 12544,
+      "AllTimePennys": 396770
     },
     {
       "PlayerName": "stitchinstacey",
@@ -3218,9 +3218,9 @@
     },
     {
       "PlayerName": "thelupineone",
-      "AuthorCredits": 94,
-      "CurrentSeasonPennys": 26902,
-      "AllTimePennys": 561522
+      "AuthorCredits": 95,
+      "CurrentSeasonPennys": 29548,
+      "AllTimePennys": 564168
     },
     {
       "PlayerName": "thenexinator",
@@ -3309,8 +3309,8 @@
     {
       "PlayerName": "topper1gaming",
       "AuthorCredits": 44,
-      "CurrentSeasonPennys": 4224,
-      "AllTimePennys": 211756
+      "CurrentSeasonPennys": 6119,
+      "AllTimePennys": 213651
     },
     {
       "PlayerName": "toshidaru",
@@ -3483,8 +3483,8 @@
     {
       "PlayerName": "woollyback",
       "AuthorCredits": 0,
-      "CurrentSeasonPennys": 18329,
-      "AllTimePennys": 186539
+      "CurrentSeasonPennys": 20110,
+      "AllTimePennys": 188320
     },
     {
       "PlayerName": "wrestler_gr4men",
@@ -3873,8 +3873,8 @@
     {
       "PlayerName": "fshftw",
       "AuthorCredits": 0,
-      "CurrentSeasonPennys": 724,
-      "AllTimePennys": 809
+      "CurrentSeasonPennys": 2560,
+      "AllTimePennys": 2645
     },
     {
       "PlayerName": "michaelgchatscrap",
@@ -3957,8 +3957,8 @@
     {
       "PlayerName": "alexanderthehuh",
       "AuthorCredits": 5,
-      "CurrentSeasonPennys": 15168,
-      "AllTimePennys": 115699
+      "CurrentSeasonPennys": 16845,
+      "AllTimePennys": 117376
     },
     {
       "PlayerName": "veradisluna",
@@ -4011,8 +4011,8 @@
     {
       "PlayerName": "robdraven",
       "AuthorCredits": 0,
-      "CurrentSeasonPennys": 0,
-      "AllTimePennys": 14495
+      "CurrentSeasonPennys": 350,
+      "AllTimePennys": 14845
     },
     {
       "PlayerName": "skenmy",
@@ -4083,8 +4083,8 @@
     {
       "PlayerName": "etothe2ipi",
       "AuthorCredits": 0,
-      "CurrentSeasonPennys": 0,
-      "AllTimePennys": 1497
+      "CurrentSeasonPennys": 657,
+      "AllTimePennys": 2154
     },
     {
       "PlayerName": "sanzuwatashi",
@@ -4107,8 +4107,8 @@
     {
       "PlayerName": "saivia_plath",
       "AuthorCredits": 0,
-      "CurrentSeasonPennys": 25480,
-      "AllTimePennys": 54819
+      "CurrentSeasonPennys": 29664,
+      "AllTimePennys": 59003
     },
     {
       "PlayerName": "pinheadz",
@@ -4175,6 +4175,12 @@
       "AuthorCredits": 0,
       "CurrentSeasonPennys": 296,
       "AllTimePennys": 296
+    },
+    {
+      "PlayerName": "crashotter",
+      "AuthorCredits": 0,
+      "CurrentSeasonPennys": 240,
+      "AllTimePennys": 240
     }
   ]
 }

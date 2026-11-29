@@ -65,7 +65,8 @@
     "cliveoflegend",
     "abme208",
     "welikeshapes",
-    "welikeshapes"
+    "welikeshapes",
+    "bc2014"
   ],
   "silverMedallists": [
     "apodonuevo",
@@ -130,7 +131,8 @@
     "oni91_573",
     "thelupineone",
     "alexanderthehuh",
-    "pljogging"
+    "pljogging",
+    "sdrawkcassab"
   ],
   "bronzeMedallists": [
     "aminthepm99",
@@ -200,7 +202,8 @@
     "icetim8",
     "colin_so",
     "holgermat",
-    "oni91_573"
+    "oni91_573",
+    "woollyback"
   ],
   "lobbyMedallists": [
     "abme208",
@@ -240,6 +243,7 @@
     "arunaromatics",
     "bc2014",
     "oni91_573",
-    "arunaromatics"
+    "arunaromatics",
+    "abme208"
   ]
 }
