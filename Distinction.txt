@@ -52,7 +52,8 @@
     "samstersamster",
     "vurtiqo",
     "lexiholmes",
-    "bc2014"
+    "bc2014",
+    "topper1gaming"
   ],
   "silverMedallists": [
     "abme208",
@@ -109,7 +110,8 @@
     "ardenfetz",
     "samstersamster",
     "bc2014",
-    "zeusless"
+    "zeusless",
+    "nowcutthatout"
   ],
   "bronzeMedallists": [
     "pr00gs",
@@ -166,7 +168,8 @@
     "welikeshapes",
     "cliveoflegend",
     "arunaromatics",
-    "opsimaths"
+    "opsimaths",
+    "thelupineone"
   ],
   "lobbyMedallists": [
     "jackwilfred",
@@ -226,6 +229,7 @@
     "nowcutthatout",
     "nowcutthatout",
     "mattthespratt",
-    "fluidfernando"
+    "fluidfernando",
+    "vurtiqo"
   ]
 }
