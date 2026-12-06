@@ -9,7 +9,8 @@
     "bc2014",
     "lexiholmes",
     "alexanderthehuh",
-    "cjbinks"
+    "cjbinks",
+    "nowcutthatout"
   ],
   "silverMedallists": [
     "cliveoflegend",
@@ -21,7 +22,8 @@
     "samstersamster",
     "kollokola",
     "mattthespratt",
-    "saivia_plath"
+    "saivia_plath",
+    "keglercoach"
   ],
   "bronzeMedallists": [
     "keglercoach",
@@ -33,7 +35,8 @@
     "abme208",
     "freeruckus",
     "epic_gali",
-    "woollyback"
+    "woollyback",
+    "supersonicsjm"
   ],
   "lobbyMedallists": []
 }

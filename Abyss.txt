@@ -49,7 +49,8 @@
     "nowcutthatout",
     "zeusless",
     "nowcutthatout",
-    "welikeshapes"
+    "welikeshapes",
+    "samstersamster"
   ],
   "silverMedallists": [],
   "bronzeMedallists": [],

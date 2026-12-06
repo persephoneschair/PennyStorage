@@ -13,7 +13,8 @@
     "oni91_573",
     "apeminkie",
     "lexiholmes",
-    "thelupineone"
+    "thelupineone",
+    "saivia_plath"
   ],
   "silverMedallists": [],
   "bronzeMedallists": [],
