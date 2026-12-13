@@ -54,7 +54,8 @@
     "lexiholmes",
     "sdrawkcassab",
     "fluffybunesq",
-    "freeruckus"
+    "freeruckus",
+    "mattthespratt"
   ],
   "silverMedallists": [],
   "bronzeMedallists": [],

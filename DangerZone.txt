@@ -95,7 +95,8 @@
     "welikeshapes",
     "bc2014",
     "bc2014",
-    "woollyback"
+    "woollyback",
+    "cliveoflegend"
   ],
   "silverMedallists": [
     "allylawlawlaw",
@@ -180,7 +181,8 @@
     "jackwilfred",
     "welikeshapes",
     "abme208",
-    "pyropygmy"
+    "pyropygmy",
+    "woollyback"
   ],
   "bronzeMedallists": [
     "abme208",
@@ -273,7 +275,8 @@
     "arunaromatics",
     "abme208",
     "cliveoflegend",
-    "pr00gs"
+    "pr00gs",
+    "oni91_573"
   ],
   "lobbyMedallists": [
     "claz0r",
@@ -355,6 +358,7 @@
     "kollokola",
     "kollokola",
     "thelupineone",
-    "saivia_plath"
+    "saivia_plath",
+    "jackwilfred"
   ]
 }

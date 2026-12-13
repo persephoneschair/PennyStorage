@@ -5,6 +5,7 @@
     "zeusless",
     "lexiholmes",
     "pr00gs",
+    "bc2014",
     "bc2014"
   ],
   "silverMedallists": [
@@ -13,7 +14,8 @@
     "keglercoach",
     "samstersamster",
     "leejwk",
-    "thelupineone"
+    "thelupineone",
+    "fluffybunesq"
   ],
   "bronzeMedallists": [
     "fluidfernando",
@@ -21,7 +23,8 @@
     "samstersamster",
     "stimpsonsangle",
     "welikeshapes",
-    "kollokola"
+    "kollokola",
+    "jr_plays_games"
   ],
   "lobbyMedallists": []
 }
