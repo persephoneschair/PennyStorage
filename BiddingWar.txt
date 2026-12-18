@@ -36,7 +36,8 @@
     "nowcutthatout",
     "samstersamster",
     "samstersamster",
-    "spokes__"
+    "spokes__",
+    "jackwilfred"
   ],
   "silverMedallists": [
     "zeusless",
@@ -74,7 +75,8 @@
     "arunaromatics",
     "jackwilfred",
     "pr00gs",
-    "samstersamster"
+    "samstersamster",
+    "cliveoflegend"
   ],
   "bronzeMedallists": [],
   "lobbyMedallists": [
@@ -106,6 +108,7 @@
     "samstersamster",
     "thelupineone",
     "zeusless",
-    "saivia_plath"
+    "saivia_plath",
+    "fluffybunesq"
   ]
 }

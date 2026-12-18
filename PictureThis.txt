@@ -5,13 +5,15 @@
     "jr_plays_games",
     "cliveoflegend",
     "silverelectron",
-    "saivia_plath"
+    "saivia_plath",
+    "thelupineone"
   ],
   "silverMedallists": [
     "silverelectron",
     "ardenfetz",
     "silverelectron",
-    "abme208"
+    "abme208",
+    "mattthespratt"
   ],
   "bronzeMedallists": [
     "jackwilfred",
@@ -19,7 +21,8 @@
     "welikeshapes",
     "paulister",
     "fluidfernando",
-    "oni91_573"
+    "oni91_573",
+    "jerryeris"
   ],
   "lobbyMedallists": []
 }
